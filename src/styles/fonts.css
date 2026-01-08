@@ -1,0 +1,23 @@
+/* Gill Sans Bold */
+@font-face {
+  font-family: 'Gill Sans';
+  src: local('Gill Sans Bold'), local('GillSans-Bold');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Yu Gothic StdN E (Extra Bold) */
+@font-face {
+  font-family: 'Yu Gothic StdN';
+  src: local('YuGothicStdN-ExtraBold'), local('Yu Gothic StdN E');
+  font-weight: 800;
+  font-style: normal;
+}
+
+/* Hiragino Maru Gothic Pro W4 */
+@font-face {
+  font-family: 'Hiragino Maru Gothic Pro';
+  src: local('Hiragino Maru Gothic Pro W4'), local('HiraginoMaruGothicPro-W4');
+  font-weight: 400;
+  font-style: normal;
+}
